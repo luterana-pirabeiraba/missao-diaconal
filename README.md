@@ -37,6 +37,8 @@ missao-diaconal/
 │   └── produtos.json
 │
 ├── img/
+│   ├── brecho/
+│   │   └── teste.py
 │   ├── logos/
 │   │   ├── background_igreja.png
 │   │   ├── logo_diaconia_IECLB.png
@@ -47,10 +49,22 @@ missao-diaconal/
 │   │   ├── logo_missao_diaconal2.png
 │   │   ├── logo_missao_diaconal3.png
 │   │   └── logo_missao_diaconal4.png
-│   │
 │   └── missao_diaconal/
+│       ├── culto_10_11.jpeg
+│       ├── aula-culinaria-setembro-2026.jpg
+│       ├── brecho-11-08-2026.jpg
 │       ├── cestas_basicas.jpeg
-│       └── curso_culinaria_2025.jpeg
+│       ├── culto_10_11.jpeg
+│       ├── culto-04-08-2026.jpg
+│       ├── culto-08-09-2026.jpg
+│       ├── culto-15-09-2026.jpg
+│       ├── curso_culinaria_2025.jpeg
+│       ├── curso_culinaria_2026.jpeg
+│       ├── dia_das_criancas.jpg
+│       ├── dia_das_criancas1.jpg
+│       ├── dia_das_criancas2.jpg
+│       ├── dia_das_criancas3.jpg
+│       └── momento-das-criancas-02-06-2026
 │
 ├── js/
 │   ├── main.js
