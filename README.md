@@ -39,6 +39,7 @@ missao-diaconal/
 ├── img/
 │   ├── brecho/
 │   │   └── teste.py
+│   │
 │   ├── logos/
 │   │   ├── background_igreja.png
 │   │   ├── logo_diaconia_IECLB.png
@@ -49,6 +50,7 @@ missao-diaconal/
 │   │   ├── logo_missao_diaconal2.png
 │   │   ├── logo_missao_diaconal3.png
 │   │   └── logo_missao_diaconal4.png
+│   │
 │   └── missao_diaconal/
 │       ├── culto_10_11.jpeg
 │       ├── aula-culinaria-setembro-2026.jpg
