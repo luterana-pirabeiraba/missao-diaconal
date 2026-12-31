@@ -30,53 +30,34 @@ O site ainda é **estático** (isto é, HTML5, CSS3 e JavaScript puro), constru�
 missao-diaconal/
 │
 ├── css/
-│   └── style.css
+│   └── style.css                  # Estilos visuais do projeto
 │
 ├── data/
-│   ├── necessidades.json
-│   └── produtos.json
+│   ├── necessidades.json          # Cadastro de necessidades e demandas
+│   └── produtos.json              # Dados dos produtos disponíveis
 │
 ├── img/
-│   ├── brecho/
-│   │   └── teste.py
+│   ├── brecho/                    # Imagens e arquivos relacionados ao brechó
 │   │
-│   ├── logos/
-│   │   ├── background_igreja.png
-│   │   ├── logo_diaconia_IECLB.png
-│   │   ├── logo_IECLB.png
-│   │   ├── logo_igreja_branco.png
-│   │   ├── logo_igreja_preto.png
-│   │   ├── logo_missao_diaconal1.png
-│   │   ├── logo_missao_diaconal2.png
-│   │   ├── logo_missao_diaconal3.png
-│   │   └── logo_missao_diaconal4.png
+│   ├── logos/                     # Logotipos, marcas e imagens institucionais
 │   │
-│   └── missao_diaconal/
-│       ├── culto_10_11.jpeg
-│       ├── aula-culinaria-setembro-2026.jpg
-│       ├── brecho-11-08-2026.jpg
-│       ├── cestas_basicas.jpeg
-│       ├── culto_10_11.jpeg
-│       ├── culto-04-08-2026.jpg
-│       ├── culto-08-09-2026.jpg
-│       ├── culto-15-09-2026.jpg
-│       ├── curso_culinaria_2025.jpeg
-│       ├── curso_culinaria_2026.jpeg
-│       ├── dia_das_criancas.jpg
-│       ├── dia_das_criancas1.jpg
-│       ├── dia_das_criancas2.jpg
-│       ├── dia_das_criancas3.jpg
-│       └── momento-das-criancas-02-06-2026
+│   └── missao_diaconal/           # Fotografias de eventos, cultos, cursos,
+│                                  # ações sociais e atividades da missão
 │
 ├── js/
-│   ├── main.js
-│   └── vitrine.js
+│   ├── main.js                    # Funcionalidades principais do site
+│   └── vitrine.js                 # Funcionalidades da vitrine de produtos
 │
-├── ajudar.html
-├── brecho.html
-├── index.html
-├── GUIA.md
-└── README.md
+├── ajudar.html                    # Página de divulgação das necessidades e
+│                                  # formas de ajudar
+│
+├── brecho.html                    # Página do brechó solidário
+│
+├── index.html                     # Página inicial do projeto
+│
+├── GUIA.md                        # Guia de utilização e orientações
+│
+└── README.md                      # Documentação geral do projeto
 ```
 
 ## 📜 LICENSE
